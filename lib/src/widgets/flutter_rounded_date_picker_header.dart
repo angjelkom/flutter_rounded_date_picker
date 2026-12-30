@@ -109,7 +109,6 @@ class FlutterRoundedDatePickerHeader extends StatelessWidget {
 
     final Widget yearButton = IgnorePointer(
       ignoring: mode != DatePickerMode.day,
-      ignoringSemantics: false,
       child: _DateHeaderButton(
         color: Colors.transparent,
         onTap: Feedback.wrapForTap(
@@ -128,7 +127,6 @@ class FlutterRoundedDatePickerHeader extends StatelessWidget {
 
     final Widget dayButton = IgnorePointer(
       ignoring: mode == DatePickerMode.day,
-      ignoringSemantics: false,
       child: _DateHeaderButton(
         color: Colors.transparent,
         onTap: Feedback.wrapForTap(
